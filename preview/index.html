@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#111419" />
+    <title>Главное меню — прототип</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="scene" aria-label="Главное меню визуальной новеллы">
+      <div class="backdrop" aria-hidden="true"></div>
+      <div class="mist mist--one" aria-hidden="true"></div>
+      <div class="mist mist--two" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+
+      <nav class="menu" aria-label="Основная навигация">
+        <button
+          class="menu-card"
+          style="--left: 5%; --top: 17%; --angle: -1.8deg; --delay: -1.2s; --photo-x: 30%"
+          type="button"
+          data-dialog="new-game"
+        >
+          <span class="menu-card__paper">
+            <span class="menu-card__photo" aria-hidden="true"></span>
+            <span class="menu-card__label">Новая игра</span>
+            <span class="menu-card__index">01</span>
+          </span>
+        </button>
+
+        <button
+          class="menu-card"
+          style="--left: 24%; --top: 46%; --angle: 1.4deg; --delay: -3s; --photo-x: 46%"
+          type="button"
+          data-dialog="continue"
+        >
+          <span class="menu-card__paper">
+            <span class="menu-card__photo" aria-hidden="true"></span>
+            <span class="menu-card__label">Продолжить</span>
+            <span class="menu-card__index">02</span>
+          </span>
+        </button>
+
+        <button
+          class="menu-card"
+          style="--left: 43%; --top: 14%; --angle: -1.1deg; --delay: -2.1s; --photo-x: 58%"
+          type="button"
+          data-dialog="settings"
+        >
+          <span class="menu-card__paper">
+            <span class="menu-card__photo" aria-hidden="true"></span>
+            <span class="menu-card__label">Настройки</span>
+            <span class="menu-card__index">03</span>
+          </span>
+        </button>
+
+        <button
+          class="menu-card"
+          style="--left: 62%; --top: 42%; --angle: 1.7deg; --delay: -4.2s; --photo-x: 72%"
+          type="button"
+          data-dialog="credits"
+        >
+          <span class="menu-card__paper">
+            <span class="menu-card__photo" aria-hidden="true"></span>
+            <span class="menu-card__label">Авторы</span>
+            <span class="menu-card__index">04</span>
+          </span>
+        </button>
+
+        <button
+          class="menu-card"
+          style="--left: 81%; --top: 20%; --angle: -1.5deg; --delay: -0.5s; --photo-x: 88%"
+          type="button"
+          data-dialog="exit"
+        >
+          <span class="menu-card__paper">
+            <span class="menu-card__photo" aria-hidden="true"></span>
+            <span class="menu-card__label">Выход</span>
+            <span class="menu-card__index">05</span>
+          </span>
+        </button>
+      </nav>
+
+      <p class="interaction-hint">Коснитесь фотографии</p>
+    </main>
+
+    <dialog class="dialog" id="new-game">
+      <div class="dialog__content">
+        <p class="dialog__eyebrow">Глава 01</p>
+        <h2>История ещё не написана</h2>
+        <p>Главное меню готово. Следующим этапом станет сценарий и первая играбельная глава.</p>
+        <button class="dialog__button" type="button" data-close>Вернуться</button>
+      </div>
+    </dialog>
+
+    <dialog class="dialog" id="continue">
+      <div class="dialog__content">
+        <p class="dialog__eyebrow">Архив пуст</p>
+        <h2>Пока тихо</h2>
+        <p>Сохранения появятся после добавления первой главы.</p>
+        <button class="dialog__button" type="button" data-close>Вернуться</button>
+      </div>
+    </dialog>
+
+    <dialog class="dialog" id="settings">
+      <form class="dialog__content settings" method="dialog">
+        <p class="dialog__eyebrow">Интерфейс</p>
+        <h2>Настройки</h2>
+        <label>
+          Громкость атмосферы
+          <input type="range" min="0" max="100" value="65" />
+        </label>
+        <label class="settings__toggle">
+          <input type="checkbox" id="reduce-motion" />
+          <span>Уменьшить движение</span>
+        </label>
+        <button class="dialog__button" type="submit">Готово</button>
+      </form>
+    </dialog>
+
+    <dialog class="dialog" id="credits">
+      <div class="dialog__content">
+        <p class="dialog__eyebrow">Первый этап</p>
+        <h2>Авторы</h2>
+        <p>Идея и будущая история — автор проекта. Дизайн-система и интерактивный прототип — первый этап разработки.</p>
+        <button class="dialog__button" type="button" data-close>Вернуться</button>
+      </div>
+    </dialog>
+
+    <dialog class="dialog" id="exit">
+      <div class="dialog__content">
+        <p class="dialog__eyebrow">Подтверждение</p>
+        <h2>Покинуть историю?</h2>
+        <p>В Android-версии эта кнопка закрывает приложение.</p>
+        <div class="dialog__actions">
+          <button class="dialog__button dialog__button--quiet" type="button" data-close>Остаться</button>
+          <button class="dialog__button" type="button" data-close>Выйти</button>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="./menu.js"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+*.rpyc
+*.rpymc
+*.bak
+*.log
+errors.txt
+log.txt
+traceback.txt
+.DS_Store
+cache/
+saves/
+tmp/
+rapt/
+android-*/
+dists/
