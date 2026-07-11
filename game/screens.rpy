@@ -14,13 +14,10 @@ transform hanging_card_sway(base_angle=-1.0, delay=0.0):
     anchor (0.5, 0.0)
     rotate base_angle
     pause delay
-    if persistent.reduce_menu_motion:
-        rotate base_angle
-    else:
-        block:
-            ease 3.2 rotate (base_angle * -0.72)
-            ease 3.2 rotate base_angle
-            repeat
+    block:
+        ease 3.2 rotate (base_angle * -0.72)
+        ease 3.2 rotate base_angle
+        repeat
 
 transform overlay_appear:
     alpha 0.0
@@ -77,7 +74,10 @@ init:
 screen main_menu():
     tag menu
 
-    add "gui/menu-background.webp" at background_breathe
+    if persistent.reduce_menu_motion:
+        add "gui/menu-background.webp"
+    else:
+        add "gui/menu-background.webp" at background_breathe
     add Solid("#1114193D")
 
     fixed:
@@ -166,18 +166,32 @@ screen main_menu():
 
 
 screen hanging_card(label, action, xpos, ypos, angle, delay):
-    button:
-        style "hanging_menu_button"
-        action action
-        xpos xpos
-        ypos ypos
-        at hanging_card_sway(angle, delay)
+    if persistent.reduce_menu_motion:
+        button:
+            style "hanging_menu_button"
+            action action
+            xpos xpos
+            ypos ypos
+            at Transform(rotate=angle, anchor=(0.5, 0.0))
 
-        text label:
-            style "hanging_menu_label"
-            xalign 0.5
-            ypos 45
-            xmaximum 252
+            text label:
+                style "hanging_menu_label"
+                xalign 0.5
+                ypos 45
+                xmaximum 252
+    else:
+        button:
+            style "hanging_menu_button"
+            action action
+            xpos xpos
+            ypos ypos
+            at hanging_card_sway(angle, delay)
+
+            text label:
+                style "hanging_menu_label"
+                xalign 0.5
+                ypos 45
+                xmaximum 252
 
 
 screen overlay_shell():

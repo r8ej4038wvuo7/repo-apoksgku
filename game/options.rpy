@@ -4,6 +4,7 @@ define build.name = "horror_novel_menu"
 
 define config.screen_width = 1920
 define config.screen_height = 1080
+define config.check_conflicting_properties = True
 
 define config.window = "auto"
 define config.window_show_transition = Dissolve(0.2)
