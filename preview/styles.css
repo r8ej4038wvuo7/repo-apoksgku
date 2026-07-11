@@ -1,18 +1,18 @@
 @font-face {
-  font-family: "Gloock";
-  src: url("./assets/Gloock-Regular.ttf") format("truetype");
+  font-family: "Lora";
+  src: url("./assets/Lora-Regular.ttf") format("truetype");
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Instrument Sans";
-  src: url("./assets/InstrumentSans-Regular.ttf") format("truetype");
+  font-family: "Jura";
+  src: url("./assets/Jura-Medium.ttf") format("truetype");
   font-display: swap;
 }
 
 :root {
   color-scheme: dark;
-  font-family: "Instrument Sans", sans-serif;
+  font-family: "Jura", sans-serif;
   background: #111419;
   --paper: #d8d7d0;
   --ink: #15181d;
@@ -179,7 +179,7 @@ button {
   left: 50%;
   width: 92%;
   transform: translate(-50%, -50%);
-  font-family: "Gloock", serif;
+  font-family: "Lora", serif;
   font-size: clamp(14px, 1.55vw, 30px);
   line-height: 1.05;
   letter-spacing: 0.01em;
@@ -268,7 +268,7 @@ button {
 
 .dialog h2 {
   margin: 0;
-  font-family: "Gloock", serif;
+  font-family: "Lora", serif;
   font-size: clamp(38px, 5vw, 62px);
   font-weight: 400;
   line-height: 0.96;

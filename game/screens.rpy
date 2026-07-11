@@ -35,7 +35,7 @@ init:
         padding (18, 18)
 
     style hanging_menu_label:
-        font "gui/fonts/Gloock-Regular.ttf"
+        font "gui/fonts/Lora-Regular.ttf"
         size 31
         color "#F4F1E9"
         hover_color "#FFFFFF"
@@ -43,13 +43,13 @@ init:
         textalign 0.5
 
     style overlay_heading:
-        font "gui/fonts/Gloock-Regular.ttf"
+        font "gui/fonts/Lora-Regular.ttf"
         size 54
         color "#F2EFE7"
         textalign 0.5
 
     style overlay_body:
-        font "gui/fonts/InstrumentSans-Regular.ttf"
+        font "gui/fonts/Jura-Medium.ttf"
         size 28
         color "#D1D3D2"
         line_spacing 8
@@ -64,7 +64,7 @@ init:
         padding (24, 16)
 
     style overlay_button_text:
-        font "gui/fonts/InstrumentSans-Regular.ttf"
+        font "gui/fonts/Jura-Medium.ttf"
         size 25
         color "#171A1E"
         hover_color "#FFFFFF"
@@ -157,7 +157,7 @@ screen main_menu():
         )
 
     text _("КОСНИТЕСЬ ФОТОГРАФИИ"):
-        font "gui/fonts/InstrumentSans-Regular.ttf"
+        font "gui/fonts/Jura-Medium.ttf"
         size 18
         color "#E5E4DEAA"
         kerning 4
